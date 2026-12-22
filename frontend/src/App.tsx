@@ -2,10 +2,11 @@ import { useEffect, useState } from "react";
 import VoiceButton from "./VoiceButton";
 import Calendar from "./Calendar";
 
-const API = (import.meta.env.VITE_API_URL || "http://localhost:8000").replace(/\/$/, "");
+const online = window.location.hostname !== "localhost";
+const API = online ? "https://career-pilot-ai-jj4f.vercel.app" : "http://localhost:8000";
 
 // The online version asks for your password once and remembers it in this browser
-if (import.meta.env.VITE_API_URL && !localStorage.getItem("password")) {
+ if (online && !localStorage.getItem("password")) {
   localStorage.setItem("password", window.prompt("Password") ?? "");
 }
 const STAGES = ["Saved", "Applied", "Assessment", "Interview", "Offer", "Rejected"];
