@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+google-genai
+pydantic
+python-dotenv
+psycopg[binary]
+pytest
+httpx
