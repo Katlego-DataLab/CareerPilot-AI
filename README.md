@@ -130,17 +130,7 @@ I used ChatGPT to plan the idea and compare tech stacks. I used Claude to write 
 
 ## Where the AI got it wrong
 
-In the first test, the model set a task owner to "I" instead of naming me in a consistent way. I updated the prompt so that "I" and "me" become "Me". The review screen also lets me correct any mistake before saving.
-
-## Limitations and what I would improve
-
-- There is one shared password and no separate user accounts.
-- Voice input depends on browser support, and the browser may send audio to an online speech service.
-- Notes are sent to Google's Gemini API, so avoid pasting sensitive information.
-- The monthly summary shows each application's current stage, not its history.
-- Saved applications cannot yet be deleted or renamed.
-- Next I would add user accounts, stage history, editing and deleting, and more tests.
-
+While recording my demo, I said "The Innoverse" in a voice note and the company name was captured with the wrong spelling. Speech recognition can mishear names, especially unusual ones. I can fix this before saving, because both the transcript and the extracted details are editable. Next time, I would like the app to suggest company names I have already saved.
 ---
 
 <p align="center">Built with 🤍 by <strong>Katlego Mathebula</strong></p>
