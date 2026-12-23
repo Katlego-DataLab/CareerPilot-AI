@@ -131,6 +131,8 @@ I used ChatGPT to plan the idea and compare tech stacks. I used Claude to write 
 ## Where the AI got it wrong
 
 While recording my demo, I said "The Innoverse" in a voice note and the company name was captured with the wrong spelling. Speech recognition can mishear names, especially unusual ones. I can fix this before saving, because both the transcript and the extracted details are editable. Next time, I would like the app to suggest company names I have already saved.
+
+In an earlier test, the Gemini model also set a task owner to "I". I updated the prompt so that "I" and "me" become "Me".
 ---
 
 <p align="center">Built with 🤍 by <strong>Katlego Mathebula</strong></p>
