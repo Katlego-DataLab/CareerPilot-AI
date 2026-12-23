@@ -16,8 +16,9 @@
 - **Live app:** [career-pilot-ai-ccs2.vercel.app](https://career-pilot-ai-ccs2.vercel.app) (password protected because it holds my own applications; use the steps below to run your own copy)
 
 ## Why I built it
+I built this as the mini project for The Innoverse's Junior Developer application. The brief asked for an AI organiser that makes sense of messy notes and keeps action items in one place.
 
-While job searching, details end up scattered across emails, notes and my memory. I wanted one place that reads them and tells me what to do next.
+I chose to focus on job hunting because I've been there. Details get scattered across emails, notes, voice notes and memory, and it's easy to miss a deadline or forget to follow up. CareerPilot AI is the assistant I wished I had.
 
 ## Features
 
